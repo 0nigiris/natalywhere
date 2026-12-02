@@ -2,7 +2,7 @@
 
 <p align="center">
   A one-page <b>wayfinding card</b> — clear, human directions to a single real-world address,<br>
-  so someone can get there without maps, apps or an account.
+  so someone can get there without maps, apps or an account. (This was made just for my mom. If u are just looking at me github account GET OUT HERE pls :3)
 </p>
 
 <p align="center">
